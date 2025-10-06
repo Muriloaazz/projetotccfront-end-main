@@ -1,0 +1,88 @@
+.login-container {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #00CDCD;
+}
+
+.login-form {
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+  width: 300px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.logo {
+  width: 80px;
+  height: 80px;
+  display: block;
+  margin: 0 auto 15px auto;
+  object-fit: contain;
+}
+
+.login-title {
+  text-align: center;
+  color: #00CDCD;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.form-input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+.login-button {
+  width: 100%;
+  padding: 10px;
+  background-color: #00CDCD;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.cadastro-link {
+  width: 100%;
+  padding: 10px;
+  background-color: transparent;
+  color: #00CDCD;
+  border: 2px solid #00CDCD;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.cadastro-link:hover {
+  background-color: #00CDCD;
+  color: white;
+}
+
+.admin-button {
+  width: 100%;
+  padding: 10px;
+  background-color: #ff6b6b;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.admin-button:hover {
+  background-color: #e55555;
+}
